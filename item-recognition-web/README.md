@@ -2,7 +2,7 @@
 
 Retrobution shoplist website at https://retrobution-shoplist.pages.dev
 
-Latest used revision is: <code>retrobution_r40</code>
+Latest used revision is: <code>retrobution_r41</code>
 
 ## Setup
 
